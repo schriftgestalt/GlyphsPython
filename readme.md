@@ -6,6 +6,10 @@
 
 - run `./Python.framework/Versions/Current/bin/python3 -m pip install pyobjc brotli` (this should install an universal binary)
 
+- run `./cleanup.sh`
+
+- run `./fix_linkage.sh` (repoint bundled-lib deps on `_ssl`, `_curses`, `_curses_panel`, `_zstd` to `@loader_path`; required in Glyphs 4). To patch an existing Plugin Manager install in place: `./fix_linkage.sh "$HOME/Library/Application Support/Glyphs 4/Repositories/Python"`
+
 - Remove the following files and folders:
 	- All other versions that might be in the `Versions` folder. 
 	- from Python.framework/Versions/3.XX/lib/python3.xx/

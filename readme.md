@@ -1,32 +1,20 @@
 ## Update instructions
 
-- remove "Python.framework"
+Run the packaging script:
 
-- run `python3 relocatable-python/make_relocatable_python_framework.py --python-version 3.XX.Y --destination . --os-version 11`
+```sh
+./package.sh            # builds the default version
+./package.sh 3.14.6     # builds a specific version
+```
 
-- run `./Python.framework/Versions/Current/bin/python3 -m pip install pyobjc brotli pytest` (this should install an universal binary)
+`package.sh` contains all steps to build a python framework for Glyphs 
 
-- Remove the following files and folders:
-	- All other versions that might be in the `Versions` folder. 
-	- from Python.framework/Versions/3.XX/lib/python3.xx/
-		- test
-		- idlelib
-		- distutils
-		- tk8.6
-		- Tk.tiff
-		- Tk.icns
-		- tkConfig.sh
-		- libtk8.6.dylib
-		- libtcl8.6.dylib
-		- libtclstub8.6.a
-		- libtkstub8.6.a
-		- tcl8.6
-		- site-packages/setuptools
-	- from Python.framework/Versions/3.XX/lib
-		- tcl8
-		- libtclstub8.6.a
-		- libtkstub8.6.a
-	- Python.framework/Versions/3.XX/Resources/English.lproj
-	- Python.framework/Versions/3.XX/Resources/Python.app
-	- Python.framework/Versions/3.XX/share
-	- all `__pycache__` folders
+1. **Backup** – moves any existing `Python.framework` aside to a timestamped folder.
+2. **Build** – runs `relocatable-python/make_relocatable_python_framework.py`.
+3. **pip** – installs the modules we ship (`pyobjc brotli pytest certifi`).
+4. **certifi post-processing** – writes `site-packages/sitecustomize.py`.
+5. **Cleanup** – strips tests, Tcl/Tk, other versions, and the app scaffolding we don't need.
+
+Configuration (Python version, macOS target, package list) lives in the `--- config ---` block at the top of the script.
+
+> ⚠️ **Make sure to run on Apple Silicon machine to produce a universal binary. 

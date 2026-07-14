@@ -14,7 +14,7 @@
 		</data>
 		<key>Resources/Python.app/Contents/MacOS/Python</key>
 		<data>
-		Vth46bfnKLsr3t9dx1AJ0Z40eNs=
+		C0GXm7v4sHglZd4UQu2CsxgTrds=
 		</data>
 		<key>Resources/Python.app/Contents/PkgInfo</key>
 		<data>
@@ -76,7 +76,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ulu6n7XvDjknoAi5zyX2/GuOy2PfHE+lWreUPYJYs8Y=
+			szd8D8I9I+62FEO1ogMuhNJrKMEQUGVZYmaU2qTnKYk=
 			</data>
 		</dict>
 		<key>Resources/Python.app/Contents/PkgInfo</key>
@@ -150,7 +150,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gvmB+WR8Zj6MF7T0EMueDXev12Lud1rgKpZObge8ulc=
+			lKpuU5u13eLB/NbQJu80aek8XEW9ch0evDG8p4B09lQ=
 			</data>
 		</dict>
 		<key>bin/python3.14-config</key>
@@ -2181,7 +2181,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GMztZRtDcuHwPYW2sh+hWNIBxoUnOjP0jhpoEqYko1U=
+			e2YH5aEyO0zyITvyYD0j1zVRMRYtAPCtp6oOPiT90Nc=
 			</data>
 		</dict>
 		<key>lib/libmenu.dylib</key>
@@ -2193,7 +2193,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HfLLLXB+I4TyRFx7abYVSdWyTIherqUJhLkOjDQjcwQ=
+			bv9ewGLFKZSHjTgBcl5XCM24b7OSkzDgRPDC51eRkXQ=
 			</data>
 		</dict>
 		<key>lib/libncurses.dylib</key>
@@ -6219,7 +6219,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			f9XsXXWAZxs9yGyp+mXZbi60Nc+NzkjRiJlabGp0dgs=
+			qCtKgrSoUkRdAJY7UkqB5Bx848EOQ+DQook4zFB6cvo=
 			</data>
 		</dict>
 		<key>lib/python3.14/lib-dynload/_dbm.cpython-314-darwin.so</key>
@@ -6247,7 +6247,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			AMsW91s3UMasQElPXYX/HM/cQvR6HUcG1BEqem6nF4I=
+			3K3CzIWy/I5yPeJg3hyFVE3BA2fJcCXmRcepZYfXLnA=
 			</data>
 		</dict>
 		<key>lib/python3.14/lib-dynload/_heapq.cpython-314-darwin.so</key>

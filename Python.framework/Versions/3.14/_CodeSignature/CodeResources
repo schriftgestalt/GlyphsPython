@@ -14,7 +14,7 @@
 		</data>
 		<key>Resources/Python.app/Contents/MacOS/Python</key>
 		<data>
-		C0GXm7v4sHglZd4UQu2CsxgTrds=
+		Vth46bfnKLsr3t9dx1AJ0Z40eNs=
 		</data>
 		<key>Resources/Python.app/Contents/PkgInfo</key>
 		<data>
@@ -39,19 +39,19 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			AzPhGgbjQTB1KWFeqbVEVGEYBNQ=
+			vC0nzwjlVJhLhWOtCLfQVsF23Og=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"0333e11a06e341307529615ea9b54454611804d4" or cdhash H"379798a3b85eb47fa37edab5ffef66ae06a36ecd"</string>
+			<string>cdhash H"bc2d27cf08e554984b8563ad08b7d056c176dce8" or cdhash H"c6e1649d006241b18ba174c173654c1ad667e7a7"</string>
 		</dict>
 		<key>Frameworks/Tk.framework</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			qEmfqtUmfySdRmvCciNDjIQFAPw=
+			NOiEXbwjFfC+0VslY+zZ2Pxn72M=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"a8499faad5267f249d466bc27223438c840500fc" or cdhash H"c75193996ccd38cc6fb69736ee88585e49b9a6a1"</string>
+			<string>cdhash H"34e8845dbc2315f0bed15b2563ecd9d8fc67ef63" or cdhash H"14d8680b06a2870de569e64a7d5d8ecfca4c3155"</string>
 		</dict>
 		<key>Headers</key>
 		<dict>
@@ -76,7 +76,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			szd8D8I9I+62FEO1ogMuhNJrKMEQUGVZYmaU2qTnKYk=
+			ulu6n7XvDjknoAi5zyX2/GuOy2PfHE+lWreUPYJYs8Y=
 			</data>
 		</dict>
 		<key>Resources/Python.app/Contents/PkgInfo</key>
@@ -2152,7 +2152,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fmgd9e5NmCWasDtgqf7Jqv+XCVcD5UBTzFzEn3z3ypc=
+			73JncibGRwHIx+nvEcMs86xsac86SPwuyB2V/B+enio=
 			</data>
 		</dict>
 		<key>lib/libcrypto.dylib</key>
@@ -2169,7 +2169,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jYszkqrZrWP5/q12pxUzOfEKW1kBUh8paJuUJGIecjo=
+			905zhXnJGfcs4XwS23Zcy7mV30YVgPVDYNak4qhOcQU=
 			</data>
 		</dict>
 		<key>lib/libform.dylib</key>
@@ -2181,7 +2181,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sSFdOEZUiClhOn+ll8mWa3fJrvOJs86Fp0fY4MOBdCk=
+			GMztZRtDcuHwPYW2sh+hWNIBxoUnOjP0jhpoEqYko1U=
 			</data>
 		</dict>
 		<key>lib/libmenu.dylib</key>
@@ -2193,7 +2193,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cquZMDAeL3kZ4kuzVoTS8YrC5HS+vOFdWW7u4elqDto=
+			HfLLLXB+I4TyRFx7abYVSdWyTIherqUJhLkOjDQjcwQ=
 			</data>
 		</dict>
 		<key>lib/libncurses.dylib</key>
@@ -2205,7 +2205,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kyEsiHubUFpg8aLlSw+bdCOoTVocK6h6oxvG4CxPknw=
+			CX5xYqJ3H7Ulns8sWUIYQTSDYaNkZRnSHy072Tj9Uis=
 			</data>
 		</dict>
 		<key>lib/libpanel.dylib</key>
@@ -2222,7 +2222,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			L5MgIrxUAll9B400+rD4Pqi4sPqHmhPhWWi1YJMaguA=
+			eCipYVyTyoWhBVG8Lc9mFTWMmvFVrvaOERZDXIL9Z3U=
 			</data>
 		</dict>
 		<key>lib/libssl.dylib</key>
@@ -2234,7 +2234,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XjinUOUjxvqTGrQtjQp5deznxoKimYX0YPonULV4OVA=
+			sZLVc9C7LF7pf1wTKYF7pBhuHeTak8w/NMKz3MRDsxg=
 			</data>
 		</dict>
 		<key>lib/libzstd.1.dylib</key>
@@ -6212,14 +6212,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FeZpV5xtrWIDJbnQIiGaRCfuVc2wNfLI0xLXzWPQq6Q=
+			IJRj8WUH88CKU5HIphuyh+vscnFh20BqdFW6N4LXNqs=
 			</data>
 		</dict>
 		<key>lib/python3.14/lib-dynload/_curses_panel.cpython-314-darwin.so</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IwH6TSf6qJnerzoyv+4NMr81DSso8jDSYyuGtu+gGS8=
+			f9XsXXWAZxs9yGyp+mXZbi60Nc+NzkjRiJlabGp0dgs=
 			</data>
 		</dict>
 		<key>lib/python3.14/lib-dynload/_dbm.cpython-314-darwin.so</key>
@@ -6247,7 +6247,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yDQpF4Ga9/AltoBulPZxvX72BC8jmmFIWsTuS/9w084=
+			AMsW91s3UMasQElPXYX/HM/cQvR6HUcG1BEqem6nF4I=
 			</data>
 		</dict>
 		<key>lib/python3.14/lib-dynload/_heapq.cpython-314-darwin.so</key>
@@ -6415,7 +6415,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OJf3N+TSjbyOHubyeoSb2bZnwOhdWShCVog5pFRgFwE=
+			SWFiyYLOtiJUCz/l4oN/1qAWD3Fr45lUCQPJa0Casw0=
 			</data>
 		</dict>
 		<key>lib/python3.14/lib-dynload/_statistics.cpython-314-darwin.so</key>
@@ -6499,7 +6499,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Vsen+OIlLUxL7TfKkGiV9xT0yPM7wv2eIDIkTgz5+Vk=
+			ahRChClWSDM5hcvOqdRkOIbLLP2D7MheB+23xxYvcu4=
 			</data>
 		</dict>
 		<key>lib/python3.14/lib-dynload/_uuid.cpython-314-darwin.so</key>
@@ -6527,7 +6527,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+SIXFJtBYw+mqZM1z7XBNAQ9A7ZLoEuJbjxVJSNQMxY=
+			KKFfnew8XYh9g2TfbdSbROKVCFtNQxIQAeSmPOhhWYU=
 			</data>
 		</dict>
 		<key>lib/python3.14/lib-dynload/array.cpython-314-darwin.so</key>

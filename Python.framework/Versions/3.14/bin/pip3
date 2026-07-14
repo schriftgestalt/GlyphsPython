@@ -1,6 +1,7 @@
 #!/bin/sh
-'''exec' "/Users/georg/Library/Application Support/Glyphs 3/Repositories/GlyphsPythonPlugin/Python.framework/Versions/3.14/bin/python3.14" "$0" "$@"
+'''exec' "$(dirname "$0")/python3.14" "$0" "$@"
 ' '''
+# the above calls the python3.14 interpreter relative to the directory of this script
 import sys
 from pip._internal.cli.main import main
 if __name__ == '__main__':

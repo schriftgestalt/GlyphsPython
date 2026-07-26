@@ -93,7 +93,7 @@ find "$LIB" -type d -name '*.dSYM' -exec rm -rf {} +
 
 # app scaffolding we don't launch
 rm -rf "$BUNDLE/Resources/English.lproj"
-rm -rf "$BUNDLE/Resources/Python.app"
+# rm -rf "$BUNDLE/Resources/Python.app"
 rm -rf "$BUNDLE/share"
 rm -rf "$BUNDLE/Frameworks"
 

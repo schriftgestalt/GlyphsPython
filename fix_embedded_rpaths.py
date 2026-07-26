@@ -83,7 +83,10 @@ def fix(framework_path):
             # back to it.
             rel = os.path.relpath(fw, os.path.dirname(f))
             rpath = os.path.join("@loader_path", rel)
-            if rpath in get_rpaths(f):
+            # install_name_tool may store an equivalent rpath with a trailing
+            # slash; compare slash-insensitively so re-runs are idempotent.
+            existing = {rp.rstrip("/") for rp in get_rpaths(f)}
+            if rpath.rstrip("/") in existing:
                 continue
             subprocess.check_call([INSTALL_NAME_TOOL, "-add_rpath", rpath, f])
             resign(f)
